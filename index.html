@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Collection Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Data Collection Form</h1>
+            <p>Submit your information and it will be automatically saved to our Google Sheet</p>
+        </header>
+
+        <main>
+            <form id="dataForm" class="form-container">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Company/Organization</label>
+                    <input type="text" id="company" name="company">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message/Comments</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Please share any additional information..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" name="category">
+                        <option value="">Select a category</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="support">Support Request</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="partnership">Partnership</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span class="btn-text">Submit</span>
+                    <span class="btn-loading" style="display: none;">Submitting...</span>
+                </button>
+            </form>
+
+            <div id="statusMessage" class="status-message" style="display: none;"></div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Data Collection Form. Powered by GitHub Pages & Google Sheets.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

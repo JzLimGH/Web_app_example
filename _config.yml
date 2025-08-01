@@ -1,0 +1,25 @@
+title: "Data Collection Form"
+description: "A modern form that connects to Google Sheets for data collection"
+baseurl: ""
+url: "https://username.github.io"
+
+# GitHub Pages settings
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+# Exclude files from processing
+exclude:
+  - README.md
+  - google-apps-script.js
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+
+# Include files
+include:
+  - _pages
